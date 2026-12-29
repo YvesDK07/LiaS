@@ -1,0 +1,5 @@
+pypdf
+pillow
+pypdfium2
+youtube-transcript-api
+segno

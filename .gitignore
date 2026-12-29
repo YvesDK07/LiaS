@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.lias/
+LiaS sauvegardes/
+*.zip
+.env
+Thumbs.db
+.DS_Store
+.vscode/
